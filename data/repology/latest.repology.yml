@@ -1,108 +1,3 @@
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: percol
-  binnames:
-    - percol
-  visiblename: percol
-  version: 0.2.1
-  origversion: 0.2.1-3
-  status: newest
-  maintainers:
-    - anarcat@debian.org
-  categories:
-    - misc
-- repo: homebrew
-  srcname: percol
-  visiblename: percol
-  version: 0.2.1
-  origversion: null
-  status: newest
-  summary: Interactive grep tool
-- repo: homebrew
-  srcname: percol
-  visiblename: percol
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Interactive grep tool
-- repo: pardus_21
-  subrepo: main
-  srcname: percol
-  binnames:
-    - percol
-  visiblename: percol
-  version: 0.2.1
-  origversion: 0.2.1-3
-  status: newest
-  maintainers:
-    - anarcat@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: percol
-  binnames:
-    - percol
-  visiblename: percol
-  version: 0.2.1
-  origversion: 0.2.1-3
-  status: newest
-  maintainers:
-    - anarcat@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: percol
-  binnames:
-    - percol
-  visiblename: percol
-  version: 0.2.1
-  origversion: 0.2.1-3
-  status: newest
-  maintainers:
-    - anarcat@debian.org
-  categories:
-    - misc
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: percol
-  binnames:
-    - percol
-  visiblename: percol
-  version: 0.2.1
-  origversion: 0.2.1-3
-  status: newest
-  maintainers:
-    - anarcat@debian.org
-  categories:
-    - utils
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: percol
-  binnames:
-    - percol
-  visiblename: percol
-  version: 0.2.1
-  origversion: 0.2.1-3
-  status: newest
-  maintainers:
-    - anarcat@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: percol
-  binnames:
-    - percol
-  visiblename: percol
-  version: 0.2.1
-  origversion: 0.2.1-3
-  status: newest
-  maintainers:
-    - anarcat@debian.org
-  categories:
-    - utils
 - repo: raspbian_oldstable
   subrepo: main
   srcname: percol
@@ -142,16 +37,19 @@
     - anarcat@debian.org
   categories:
     - misc
-- repo: slackbuilds
-  srcname: system/percol
-  visiblename: system/percol
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: percol
+  binnames:
+    - percol
+  visiblename: percol
   version: 0.2.1
-  origversion: null
+  origversion: 0.2.1-3
   status: newest
   maintainers:
-    - urchlay@slackware.uk
+    - anarcat@debian.org
   categories:
-    - system
+    - utils
 - repo: aur
   srcname: percol
   binname: percol
@@ -228,6 +126,95 @@
     - anarcat@debian.org
   categories:
     - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: percol
+  binnames:
+    - percol
+  visiblename: percol
+  version: 0.2.1
+  origversion: 0.2.1-3
+  status: newest
+  maintainers:
+    - anarcat@debian.org
+  categories:
+    - misc
+- repo: homebrew
+  srcname: percol
+  visiblename: percol
+  version: 0.2.1
+  origversion: null
+  status: newest
+  summary: Interactive grep tool
+- repo: homebrew
+  srcname: percol
+  visiblename: percol
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Interactive grep tool
+- repo: pardus_21
+  subrepo: main
+  srcname: percol
+  binnames:
+    - percol
+  visiblename: percol
+  version: 0.2.1
+  origversion: 0.2.1-3
+  status: newest
+  maintainers:
+    - anarcat@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: percol
+  binnames:
+    - percol
+  visiblename: percol
+  version: 0.2.1
+  origversion: 0.2.1-3
+  status: newest
+  maintainers:
+    - anarcat@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: percol
+  binnames:
+    - percol
+  visiblename: percol
+  version: 0.2.1
+  origversion: 0.2.1-3
+  status: newest
+  maintainers:
+    - anarcat@debian.org
+  categories:
+    - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: percol
+  binnames:
+    - percol
+  visiblename: percol
+  version: 0.2.1
+  origversion: 0.2.1-3
+  status: newest
+  maintainers:
+    - anarcat@debian.org
+  categories:
+    - utils
+- repo: slackbuilds
+  srcname: system/percol
+  visiblename: system/percol
+  version: 0.2.1
+  origversion: null
+  status: newest
+  maintainers:
+    - urchlay@slackware.uk
+  categories:
+    - system
 - repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: percol
